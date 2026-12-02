@@ -62,10 +62,10 @@ return {
     },
     platforms = {
         ["aarch64-linux"] = {
-            default_version = "4.1.0",
+            default_version = "4.1.1",
         },
         ["aarch64-macos"] = {
-            default_version = "4.1.0",
+            default_version = "4.1.1",
             build = {
                 backend = "custom",
                 -- TLS, QUIC, and HTTP tests run servers on loopback.
@@ -106,22 +106,22 @@ return {
             },
         },
         ["x86_64-linux"] = {
-            default_version = "4.1.0",
+            default_version = "4.1.1",
         },
     },
     versions = {
-        ["4.0.3"] = {
-            digests = {
-                ["aarch64-linux"] = "325b5c806167c13b40b1ffeadfe0248197c00eccc4cf123ec1e28d2d2fd216d9",
-                ["aarch64-macos"] = "325b5c806167c13b40b1ffeadfe0248197c00eccc4cf123ec1e28d2d2fd216d9",
-                ["x86_64-linux"] = "325b5c806167c13b40b1ffeadfe0248197c00eccc4cf123ec1e28d2d2fd216d9",
-            },
-        },
         ["4.1.0"] = {
             digests = {
                 ["aarch64-linux"] = "50c17baf54cb008f6ce42d50deb4b28050a1aad711636cabd4b241c7e90cc2fd",
                 ["aarch64-macos"] = "50c17baf54cb008f6ce42d50deb4b28050a1aad711636cabd4b241c7e90cc2fd",
                 ["x86_64-linux"] = "50c17baf54cb008f6ce42d50deb4b28050a1aad711636cabd4b241c7e90cc2fd",
+            },
+        },
+        ["4.1.1"] = {
+            digests = {
+                ["aarch64-linux"] = "cb6a1080edd2f71fd0cf785d57df479fe67998aa166151f407cb50e50db8fc62",
+                ["aarch64-macos"] = "cb6a1080edd2f71fd0cf785d57df479fe67998aa166151f407cb50e50db8fc62",
+                ["x86_64-linux"] = "cb6a1080edd2f71fd0cf785d57df479fe67998aa166151f407cb50e50db8fc62",
             },
         },
     },
