@@ -64,28 +64,28 @@ test -s lex.yy.c]],
     },
     platforms = {
         ["aarch64-linux"] = {
-            default_version = "2.7.15",
+            default_version = "2.7.16",
         },
         ["aarch64-macos"] = {
-            default_version = "2.7.15",
+            default_version = "2.7.16",
         },
         ["x86_64-linux"] = {
-            default_version = "2.7.15",
+            default_version = "2.7.16",
         },
     },
     versions = {
-        ["2.7.14"] = {
-            digests = {
-                ["aarch64-linux"] = "54dac3d7ae3852a0eb863e28beb14d7e9125b53c830dd4d60b1e5b42c62d9acc",
-                ["aarch64-macos"] = "54dac3d7ae3852a0eb863e28beb14d7e9125b53c830dd4d60b1e5b42c62d9acc",
-                ["x86_64-linux"] = "54dac3d7ae3852a0eb863e28beb14d7e9125b53c830dd4d60b1e5b42c62d9acc",
-            },
-        },
         ["2.7.15"] = {
             digests = {
                 ["aarch64-linux"] = "662a46fe197e40ce32b88ee562f06e407237b6c45c3b8650008c3d0326be3aa3",
                 ["aarch64-macos"] = "662a46fe197e40ce32b88ee562f06e407237b6c45c3b8650008c3d0326be3aa3",
                 ["x86_64-linux"] = "662a46fe197e40ce32b88ee562f06e407237b6c45c3b8650008c3d0326be3aa3",
+            },
+        },
+        ["2.7.16"] = {
+            digests = {
+                ["aarch64-linux"] = "ec52ad260f390102c834593e2a2de0d33e9acf3ce0434fb1c77c1bdaf0b1ad27",
+                ["aarch64-macos"] = "ec52ad260f390102c834593e2a2de0d33e9acf3ce0434fb1c77c1bdaf0b1ad27",
+                ["x86_64-linux"] = "ec52ad260f390102c834593e2a2de0d33e9acf3ce0434fb1c77c1bdaf0b1ad27",
             },
         },
     },
