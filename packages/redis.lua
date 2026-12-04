@@ -98,28 +98,28 @@ rm -rf "$d"
     },
     platforms = {
         ["aarch64-linux"] = {
-            default_version = "8.12.0",
+            default_version = "8.12.1",
         },
         ["aarch64-macos"] = {
-            default_version = "8.12.0",
+            default_version = "8.12.1",
         },
         ["x86_64-linux"] = {
-            default_version = "8.12.0",
+            default_version = "8.12.1",
         },
     },
     versions = {
-        ["8.10.3"] = {
-            digests = {
-                ["aarch64-linux"] = "edde778f6bdee7581e42fc139ca9e07e2822212092f7501f99989656e3629d02",
-                ["aarch64-macos"] = "edde778f6bdee7581e42fc139ca9e07e2822212092f7501f99989656e3629d02",
-                ["x86_64-linux"] = "edde778f6bdee7581e42fc139ca9e07e2822212092f7501f99989656e3629d02",
-            },
-        },
         ["8.12.0"] = {
             digests = {
                 ["aarch64-linux"] = "b0100a879b2d45dc97d8fda941127609d648f8913008db1b65a2f72a8ae36c8b",
                 ["aarch64-macos"] = "b0100a879b2d45dc97d8fda941127609d648f8913008db1b65a2f72a8ae36c8b",
                 ["x86_64-linux"] = "b0100a879b2d45dc97d8fda941127609d648f8913008db1b65a2f72a8ae36c8b",
+            },
+        },
+        ["8.12.1"] = {
+            digests = {
+                ["aarch64-linux"] = "cc8664f360d88e96d1a8ab49c389becf212a8701d0333d3d39feea4f0f8ca8b6",
+                ["aarch64-macos"] = "cc8664f360d88e96d1a8ab49c389becf212a8701d0333d3d39feea4f0f8ca8b6",
+                ["x86_64-linux"] = "cc8664f360d88e96d1a8ab49c389becf212a8701d0333d3d39feea4f0f8ca8b6",
             },
         },
     },
