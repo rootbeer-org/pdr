@@ -56,10 +56,10 @@ return {
     outputs = {},
     platforms = {
         ["aarch64-linux"] = {
-            default_version = "2.5.4",
+            default_version = "2.5.5",
         },
         ["x86_64-linux"] = {
-            default_version = "2.5.4",
+            default_version = "2.5.5",
         },
     },
     versions = {
@@ -67,6 +67,12 @@ return {
             digests = {
                 ["aarch64-linux"] = "23b1c644ab4f13269d3a9ff26734f473f622deff6ed60492171a9a25f603f078",
                 ["x86_64-linux"] = "23b1c644ab4f13269d3a9ff26734f473f622deff6ed60492171a9a25f603f078",
+            },
+        },
+        ["2.5.5"] = {
+            digests = {
+                ["aarch64-linux"] = "388142b5908763afacbe8fff25f50f025c30a45697e1314e0a113f2e7e6eee4d",
+                ["x86_64-linux"] = "388142b5908763afacbe8fff25f50f025c30a45697e1314e0a113f2e7e6eee4d",
             },
         },
     },
