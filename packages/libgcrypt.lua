@@ -67,13 +67,13 @@ printf abc | hmac256 key | grep -q "$expected"]],
     },
     platforms = {
         ["aarch64-linux"] = {
-            default_version = "1.12.4",
+            default_version = "1.12.5",
         },
         ["aarch64-macos"] = {
-            default_version = "1.12.4",
+            default_version = "1.12.5",
         },
         ["x86_64-linux"] = {
-            default_version = "1.12.4",
+            default_version = "1.12.5",
         },
     },
     versions = {
@@ -82,6 +82,13 @@ printf abc | hmac256 key | grep -q "$expected"]],
                 ["aarch64-linux"] = "d77f68f48879510e79a2f65977ccc68981781ea0923e5bdffac2a193ea3d660e",
                 ["aarch64-macos"] = "d77f68f48879510e79a2f65977ccc68981781ea0923e5bdffac2a193ea3d660e",
                 ["x86_64-linux"] = "d77f68f48879510e79a2f65977ccc68981781ea0923e5bdffac2a193ea3d660e",
+            },
+        },
+        ["1.12.5"] = {
+            digests = {
+                ["aarch64-linux"] = "e44f3071bd66b6b06b7982af42bef28001984f7ea240f9fa74b575202686cbdd",
+                ["aarch64-macos"] = "e44f3071bd66b6b06b7982af42bef28001984f7ea240f9fa74b575202686cbdd",
+                ["x86_64-linux"] = "e44f3071bd66b6b06b7982af42bef28001984f7ea240f9fa74b575202686cbdd",
             },
         },
     },
