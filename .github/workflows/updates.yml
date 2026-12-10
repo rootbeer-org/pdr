@@ -52,6 +52,16 @@ jobs:
             jq -r 'select(.skipped) | "- \(.name): \(.skipped)"' "$RUNNER_TEMP/updates.jsonl"
           } >> "$GITHUB_STEP_SUMMARY"
 
+      # A bump unpacks prebuilt archives in rb's bwrap sandbox to record their
+      # trees, which needs unprivileged user namespaces that Ubuntu blocks.
+      - name: Let rb's sandbox run
+        run: |
+          if [[ ! -x /usr/bin/bwrap ]]; then
+            sudo apt-get update --quiet
+            sudo apt-get install --yes --quiet bubblewrap
+          fi
+          sudo sysctl -w kernel.apparmor_restrict_unprivileged_userns=0
+
       - name: Mint a token to open the PRs
         id: app
         uses: actions/create-github-app-token@bcd2ba49218906704ab6c1aa796996da409d3eb1
@@ -123,6 +133,7 @@ jobs:
 
             if [[ -n $failed ]]; then
               echo "- $name: $failed" >> "$GITHUB_STEP_SUMMARY"
+              echo "::warning title=$name::$failed"
               git reset --quiet --hard
               continue
             fi
