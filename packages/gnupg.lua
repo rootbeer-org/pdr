@@ -171,13 +171,13 @@ sed 's/check/chack/' msg.asc > bad.asc
     },
     platforms = {
         ["aarch64-linux"] = {
-            default_version = "2.5.24",
+            default_version = "2.5.25",
         },
         ["aarch64-macos"] = {
-            default_version = "2.5.24",
+            default_version = "2.5.25",
         },
         ["x86_64-linux"] = {
-            default_version = "2.5.24",
+            default_version = "2.5.25",
         },
     },
     versions = {
@@ -186,6 +186,13 @@ sed 's/check/chack/' msg.asc > bad.asc
                 ["aarch64-linux"] = "bf149d01a2b9fcc0e4589b8ae8697d3d5c557ea48ed95a3fa55dd3b1187e6039",
                 ["aarch64-macos"] = "bf149d01a2b9fcc0e4589b8ae8697d3d5c557ea48ed95a3fa55dd3b1187e6039",
                 ["x86_64-linux"] = "bf149d01a2b9fcc0e4589b8ae8697d3d5c557ea48ed95a3fa55dd3b1187e6039",
+            },
+        },
+        ["2.5.25"] = {
+            digests = {
+                ["aarch64-linux"] = "cb92f9dd4815d2206682a0eb93e9dec884cf9bcead374ae6a7ca91df9f250091",
+                ["aarch64-macos"] = "cb92f9dd4815d2206682a0eb93e9dec884cf9bcead374ae6a7ca91df9f250091",
+                ["x86_64-linux"] = "cb92f9dd4815d2206682a0eb93e9dec884cf9bcead374ae6a7ca91df9f250091",
             },
         },
     },
