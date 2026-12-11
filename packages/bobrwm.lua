@@ -30,7 +30,7 @@ return {
     },
     platforms = {
         ["aarch64-macos"] = {
-            default_version = "0.1.0-main+14960e9e58a0",
+            default_version = "0.1.0-main+3aa7177176ae",
         },
     },
     versions = {
@@ -44,15 +44,15 @@ return {
             commit = "14960e9e58a023598896c3dc1dd4eaba50a27650",
             serial = 20261122131500,
         },
-        ["0.1.0-main+37dff99b3e09"] = {
+        ["0.1.0-main+3aa7177176ae"] = {
             digests = {
-                ["aarch64-macos"] = "22fc2198a1c6d91ef84831fb9fe570307a86f0051da1ecae4ad0d96a51d33fbf",
+                ["aarch64-macos"] = "31337d51859dc05d5ded66b55ae7977b3fd81380826cfdbc91dad929e2120ad8",
             },
             trees = {
-                ["aarch64-macos"] = "b9d5780e83c85024f99096c7ec5feed109603f8a6112e1a2dcb36ef70ebc1745",
+                ["aarch64-macos"] = "43ce13b3e4e6000b7219217d0589a03bae18344e9ec6aba7d2a45f75b4f4a9fe",
             },
-            commit = "37dff99b3e09ccb6bc3048a52ea1117af09a5b72",
-            serial = 20261119165332,
+            commit = "3aa7177176ae0085ad4591184148c928d44c4be9",
+            serial = 20261209143556,
         },
     },
 }
