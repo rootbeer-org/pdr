@@ -43,24 +43,16 @@ return {
     },
     platforms = {
         ["aarch64-linux"] = {
-            default_version = "1.106.4",
+            default_version = "1.106.5",
         },
         ["aarch64-macos"] = {
-            default_version = "1.106.4",
+            default_version = "1.106.5",
         },
         ["x86_64-linux"] = {
-            default_version = "1.106.4",
+            default_version = "1.106.5",
         },
     },
     versions = {
-        ["1.106.3"] = {
-            digests = {
-                ["aarch64-linux"] = "4ab9651d0cfe53b3bc20d919249537edf7500d563d49eadc9ef0188355017d37",
-                ["aarch64-macos"] = "4ab9651d0cfe53b3bc20d919249537edf7500d563d49eadc9ef0188355017d37",
-                ["x86_64-linux"] = "4ab9651d0cfe53b3bc20d919249537edf7500d563d49eadc9ef0188355017d37",
-            },
-            commit = "7e9999a533f50c39f18919e1879bc48cd963036c",
-        },
         ["1.106.4"] = {
             digests = {
                 ["aarch64-linux"] = "6bfa4ff98d97323bce5d6628b02263f6aa01ca9e956bcea1483ac8f68165a66b",
@@ -68,6 +60,14 @@ return {
                 ["x86_64-linux"] = "6bfa4ff98d97323bce5d6628b02263f6aa01ca9e956bcea1483ac8f68165a66b",
             },
             commit = "495fc46e0376ace00c2c941cafd9d43a7be01e73",
+        },
+        ["1.106.5"] = {
+            digests = {
+                ["aarch64-linux"] = "bd66c6e2f1ab47b34c648d701ec3c3e0c47ac18dbaf2d49182328c7bee08f450",
+                ["aarch64-macos"] = "bd66c6e2f1ab47b34c648d701ec3c3e0c47ac18dbaf2d49182328c7bee08f450",
+                ["x86_64-linux"] = "bd66c6e2f1ab47b34c648d701ec3c3e0c47ac18dbaf2d49182328c7bee08f450",
+            },
+            commit = "9427c4b5d01e9f0374794cfa58dd3afd987f617a",
         },
     },
 }
