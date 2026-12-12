@@ -40,7 +40,7 @@ return {
     },
     platforms = {
         ["aarch64-macos"] = {
-            default_version = "1.104.7",
+            default_version = "1.106.5",
         },
     },
     versions = {
@@ -50,6 +50,14 @@ return {
             },
             trees = {
                 ["aarch64-macos"] = "2392c0a5db4cace77a0855c94db28d1de3ed0d95e97fc107bca5eae6cb04bcb3",
+            },
+        },
+        ["1.106.5"] = {
+            digests = {
+                ["aarch64-macos"] = "69f0bc28f15215b8b48b8406683c690980624ef04e7dd665c150d2cd8bd7d5ba",
+            },
+            trees = {
+                ["aarch64-macos"] = "4c29c9985b861e9fcd4a5a1b8d2a35c48e325efdbb3c7b9358b21a1c17934962",
             },
         },
     },
