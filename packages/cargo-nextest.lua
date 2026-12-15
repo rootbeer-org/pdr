@@ -35,10 +35,10 @@ return {
     },
     platforms = {
         ["aarch64-linux"] = {
-            default_version = "0.9.152",
+            default_version = "0.9.154",
         },
         ["aarch64-macos"] = {
-            default_version = "0.9.152",
+            default_version = "0.9.154",
             build = {
                 backend = "rust",
                 dependencies = {
@@ -51,22 +51,22 @@ return {
             },
         },
         ["x86_64-linux"] = {
-            default_version = "0.9.152",
+            default_version = "0.9.154",
         },
     },
     versions = {
-        ["0.9.151"] = {
-            digests = {
-                ["aarch64-linux"] = "613c8855e6a5b9f9d12920bf74a0c191af3f8b5f86ff4cf27446f0f7adfc44ec",
-                ["aarch64-macos"] = "613c8855e6a5b9f9d12920bf74a0c191af3f8b5f86ff4cf27446f0f7adfc44ec",
-                ["x86_64-linux"] = "613c8855e6a5b9f9d12920bf74a0c191af3f8b5f86ff4cf27446f0f7adfc44ec",
-            },
-        },
         ["0.9.152"] = {
             digests = {
                 ["aarch64-linux"] = "b93dfdf2c5d187f0154e71ee86bcfc40e8ea39abfe7bf20f95f1fa05c12afb2f",
                 ["aarch64-macos"] = "b93dfdf2c5d187f0154e71ee86bcfc40e8ea39abfe7bf20f95f1fa05c12afb2f",
                 ["x86_64-linux"] = "b93dfdf2c5d187f0154e71ee86bcfc40e8ea39abfe7bf20f95f1fa05c12afb2f",
+            },
+        },
+        ["0.9.154"] = {
+            digests = {
+                ["aarch64-linux"] = "a28b89f691c23ad41b0181598be87863878dc1b2be4a8e24716abbe39c6e6205",
+                ["aarch64-macos"] = "a28b89f691c23ad41b0181598be87863878dc1b2be4a8e24716abbe39c6e6205",
+                ["x86_64-linux"] = "a28b89f691c23ad41b0181598be87863878dc1b2be4a8e24716abbe39c6e6205",
             },
         },
     },
