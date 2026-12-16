@@ -40,13 +40,13 @@ return {
     },
     platforms = {
         ["aarch64-linux"] = {
-            default_version = "0.19.1",
+            default_version = "0.19.2",
         },
         ["aarch64-macos"] = {
-            default_version = "0.19.1",
+            default_version = "0.19.2",
         },
         ["x86_64-linux"] = {
-            default_version = "0.19.1",
+            default_version = "0.19.2",
         },
     },
     versions = {
@@ -57,6 +57,13 @@ return {
                 ["x86_64-linux"] = "7accc1f4ad074285086573b084387bef5871872ef16e3f292d5818a99e4feeae",
             },
             revision = 2,
+        },
+        ["0.19.2"] = {
+            digests = {
+                ["aarch64-linux"] = "fd032016f8f121f39908302e9bb5bb5e2458c894ea8eb0aa9fc1a440c3ca4eb0",
+                ["aarch64-macos"] = "fd032016f8f121f39908302e9bb5bb5e2458c894ea8eb0aa9fc1a440c3ca4eb0",
+                ["x86_64-linux"] = "fd032016f8f121f39908302e9bb5bb5e2458c894ea8eb0aa9fc1a440c3ca4eb0",
+            },
         },
     },
 }
