@@ -140,28 +140,28 @@ CURL_LIBS="$(pkgconf --static --libs libcurl)" LDFLAGS="$LDFLAGS $frameworks" ex
     },
     platforms = {
         ["aarch64-linux"] = {
-            default_version = "8.6.0",
+            default_version = "8.6.1",
         },
         ["aarch64-macos"] = {
-            default_version = "8.6.0",
+            default_version = "8.6.1",
         },
         ["x86_64-linux"] = {
-            default_version = "8.6.0",
+            default_version = "8.6.1",
         },
     },
     versions = {
-        ["8.5.13"] = {
+        ["8.5.14"] = {
             digests = {
-                ["aarch64-linux"] = "607602acaf0c3061818e9916ec44a058e8b3d43959a83862b9cd3ec7bf5b785f",
-                ["aarch64-macos"] = "607602acaf0c3061818e9916ec44a058e8b3d43959a83862b9cd3ec7bf5b785f",
-                ["x86_64-linux"] = "607602acaf0c3061818e9916ec44a058e8b3d43959a83862b9cd3ec7bf5b785f",
+                ["aarch64-linux"] = "1aa2b57cb65747377cb76c54c21780b6fb5b1906af431f8e2812e5ab3435e17e",
+                ["aarch64-macos"] = "1aa2b57cb65747377cb76c54c21780b6fb5b1906af431f8e2812e5ab3435e17e",
+                ["x86_64-linux"] = "1aa2b57cb65747377cb76c54c21780b6fb5b1906af431f8e2812e5ab3435e17e",
             },
         },
-        ["8.6.0"] = {
+        ["8.6.1"] = {
             digests = {
-                ["aarch64-linux"] = "5f84beaa3d763aee1e4feed99bf54ec692c383b322e25626807b589238c3a087",
-                ["aarch64-macos"] = "5f84beaa3d763aee1e4feed99bf54ec692c383b322e25626807b589238c3a087",
-                ["x86_64-linux"] = "5f84beaa3d763aee1e4feed99bf54ec692c383b322e25626807b589238c3a087",
+                ["aarch64-linux"] = "0f10e14e6ba8727db99623ec63f71db63f7057bb64553b6da5b6332673cb95dd",
+                ["aarch64-macos"] = "0f10e14e6ba8727db99623ec63f71db63f7057bb64553b6da5b6332673cb95dd",
+                ["x86_64-linux"] = "0f10e14e6ba8727db99623ec63f71db63f7057bb64553b6da5b6332673cb95dd",
             },
         },
     },
