@@ -30,11 +30,11 @@ printf '%s\n' ok]],
     platforms = {
         ["aarch64-linux"] = {
             target = "linux-arm64.tar.gz",
-            default_version = "3.14",
+            default_version = "3.15",
         },
         ["aarch64-macos"] = {
             target = "arm64-macOS.zip",
-            default_version = "3.14",
+            default_version = "3.15",
             prebuilt = {
                 github = "jgm/pandoc",
                 tag = "{version}",
@@ -43,7 +43,7 @@ printf '%s\n' ok]],
         },
         ["x86_64-linux"] = {
             target = "linux-amd64.tar.gz",
-            default_version = "3.14",
+            default_version = "3.15",
         },
     },
     versions = {
@@ -57,6 +57,18 @@ printf '%s\n' ok]],
                 ["aarch64-linux"] = "c27acfea3ab8579b24ddae2c5c40fb7ba610f05e88603bb19b4765e9f4845551",
                 ["aarch64-macos"] = "892e4bb71cd58bc86457f68a9462e6974fb0f2653858d48c66c47c4b3f5fe733",
                 ["x86_64-linux"] = "caea124dc2f44f0501d2789028a2f5803b987999eab93e60057ee16b37f2fc4d",
+            },
+        },
+        ["3.15"] = {
+            digests = {
+                ["aarch64-linux"] = "715e5137b7594c243c4f5462ebae6d62d9d3f5bfa826f4ae833ade5e40a07052",
+                ["aarch64-macos"] = "71b87dae3a842e217588afcc2a263562eed7e97c262b15793721d7a687f17903",
+                ["x86_64-linux"] = "b1b952cf00581713d9141f571b1855bc40fc766061ea97e51bba6f48efa0ddac",
+            },
+            trees = {
+                ["aarch64-linux"] = "46a8950601fec64f5edd66adb2336f799104455adb1391d5f2333d9632acc8af",
+                ["aarch64-macos"] = "2d11e7fc0d44ec70fd45cde0664f8df192136caaa4623b7aadf32200a4f889c1",
+                ["x86_64-linux"] = "f65b0934bccb926ecc47a277dcd75d2efb51dbd0849783cf7e725956b3b338a1",
             },
         },
     },
