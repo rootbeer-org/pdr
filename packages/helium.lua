@@ -8,7 +8,7 @@ return {
     platforms = {
         ["aarch64-linux"] = {
             target = "arm64",
-            default_version = "0.23.1.1",
+            default_version = "0.23.3.1",
             upstream = {
                 github = "imputnet/helium-linux",
                 repository_id = 1043354934,
@@ -27,7 +27,7 @@ return {
             },
         },
         ["aarch64-macos"] = {
-            default_version = "0.23.1.1",
+            default_version = "0.23.3.1",
             upstream = {
                 github = "imputnet/helium-macos",
                 repository_id = 933200785,
@@ -47,7 +47,7 @@ return {
         },
         ["x86_64-linux"] = {
             target = "x86_64",
-            default_version = "0.23.1.1",
+            default_version = "0.23.3.1",
             upstream = {
                 github = "imputnet/helium-linux",
                 repository_id = 1043354934,
@@ -67,16 +67,6 @@ return {
         },
     },
     versions = {
-        ["0.22.2.1"] = {
-            digests = {
-                ["aarch64-linux"] = "0b2c823f524971b11d7db3caaca1567d01896e55b3485e72edaddf34720d7889",
-                ["aarch64-macos"] = "c3353aa936844613210203c947c3d315deb3255c78d09293141c447dd324c388",
-                ["x86_64-linux"] = "f090c811253fd68bc7eb894b982a0be221d1701f77ed4b53f6146499af8bae04",
-            },
-            trees = {
-                ["aarch64-macos"] = "21a5c4c71eecc102acbe3b3fc8a51ab03f686cdcd573cd4261af713424fd137d",
-            },
-        },
         ["0.23.1.1"] = {
             digests = {
                 ["aarch64-linux"] = "d1b9987e355ebf7d6b4593907282feb50e04dd21096f9235911d338b5a7edf58",
@@ -85,6 +75,16 @@ return {
             },
             trees = {
                 ["aarch64-macos"] = "2b17cf7b5e6d7db3cd9e5921e5ab1c36e07e45ff6f49d64555b50539346ef09d",
+            },
+        },
+        ["0.23.3.1"] = {
+            digests = {
+                ["aarch64-linux"] = "9e6fe2bc6bd844d45e23f85534132ccfea6150d64e92a939fa6cda5be04f26a3",
+                ["aarch64-macos"] = "25379b7dbb9165b1a64bfb14387316b8562af947b1b7fea3413bbaf7b42e43a9",
+                ["x86_64-linux"] = "d97c5f731d35ef1ec5d52ef0d5c12bc7c14590c82f59c2997591bc10a64eb7b4",
+            },
+            trees = {
+                ["aarch64-macos"] = "012012b69c42dd0785d8317da4328eda447b53577cd9fded979062d861a72d75",
             },
         },
     },
