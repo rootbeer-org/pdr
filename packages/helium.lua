@@ -8,7 +8,7 @@ return {
     platforms = {
         ["aarch64-linux"] = {
             target = "arm64",
-            default_version = "0.23.3.1",
+            default_version = "0.23.4.1",
             upstream = {
                 github = "imputnet/helium-linux",
                 repository_id = 1043354934,
@@ -47,7 +47,7 @@ return {
         },
         ["x86_64-linux"] = {
             target = "x86_64",
-            default_version = "0.23.3.1",
+            default_version = "0.23.4.1",
             upstream = {
                 github = "imputnet/helium-linux",
                 repository_id = 1043354934,
@@ -67,16 +67,6 @@ return {
         },
     },
     versions = {
-        ["0.23.1.1"] = {
-            digests = {
-                ["aarch64-linux"] = "d1b9987e355ebf7d6b4593907282feb50e04dd21096f9235911d338b5a7edf58",
-                ["aarch64-macos"] = "acc5985fa2d15dc6f9605aa994259c58f63f844dbee126b3fdbb1f459c847255",
-                ["x86_64-linux"] = "c278b105f170841402546022cd4c135d7cb17ec6df2e12bda2570771fc0cb0b6",
-            },
-            trees = {
-                ["aarch64-macos"] = "2b17cf7b5e6d7db3cd9e5921e5ab1c36e07e45ff6f49d64555b50539346ef09d",
-            },
-        },
         ["0.23.3.1"] = {
             digests = {
                 ["aarch64-linux"] = "9e6fe2bc6bd844d45e23f85534132ccfea6150d64e92a939fa6cda5be04f26a3",
@@ -85,6 +75,12 @@ return {
             },
             trees = {
                 ["aarch64-macos"] = "012012b69c42dd0785d8317da4328eda447b53577cd9fded979062d861a72d75",
+            },
+        },
+        ["0.23.4.1"] = {
+            digests = {
+                ["aarch64-linux"] = "20ee7e574f5e4f8ca475f22d32fb5cef9c3136c5132ba36f09543c004156d9b4",
+                ["x86_64-linux"] = "e99477eafdd4e6979c5cdc69651cca6a90468bd87b83c3e078a3ba295a03699b",
             },
         },
     },
