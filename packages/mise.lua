@@ -23,15 +23,15 @@ return {
     platforms = {
         ["aarch64-linux"] = {
             target = "linux-arm64-musl",
-            default_version = "2026.12.10",
+            default_version = "2026.12.11",
         },
         ["aarch64-macos"] = {
             target = "macos-arm64",
-            default_version = "2026.12.10",
+            default_version = "2026.12.11",
         },
         ["x86_64-linux"] = {
             target = "linux-x64-musl",
-            default_version = "2026.12.10",
+            default_version = "2026.12.11",
         },
     },
     versions = {
@@ -47,16 +47,16 @@ return {
                 ["x86_64-linux"] = "1a74c2fce87fb2b45d987c6555c8275be91e267e284b11f1ea2f68bda4dc590a",
             },
         },
-        ["2026.12.9"] = {
+        ["2026.12.11"] = {
             digests = {
-                ["aarch64-linux"] = "17c6a007627a0265b924368d52377bea1709a31dc9d623f19a85c2ccb10e882a",
-                ["aarch64-macos"] = "e0a31271438508c2de0fa2318ee1005cc0f0ecefd2be02b294fd18d8f1e99986",
-                ["x86_64-linux"] = "1ecf29db3e9d972e4b4a8871029c180c7c53b674d76bc2f8aa27961d059559b0",
+                ["aarch64-linux"] = "ba37e7d4a2ded0573c2af2d452682fab31a59aa15f2dca45522c8a4e89859b12",
+                ["aarch64-macos"] = "b3fc7c3d638c57dbf6890080f8e1369818eea3487bf82d2df6324cdeadb2d6b2",
+                ["x86_64-linux"] = "b9464728d59d6d2bb407388d1cdb7d6e0cdb92dbb2e78255f1549c3b20e38687",
             },
             trees = {
-                ["aarch64-linux"] = "fb6c1439fa316b5007bc3fcab0ec36d76f929b2ddabf653356ee51fefe620f19",
-                ["aarch64-macos"] = "296c4e5ed4259fb996e07493db114289a8108291bb1df6bc89cbbd9b6ca5b8c8",
-                ["x86_64-linux"] = "121d36439566daea20cf6019825f3fd5df895a8d067eb5f0c327b08da5c9b312",
+                ["aarch64-linux"] = "0631da1ccb168a808af396bf4b7e7882d460a09c62fe21ccbca98035f74c3d4e",
+                ["aarch64-macos"] = "486b59fb20b05ab96f40dadccb7d52aa2c38c015db590ba4ef5ba3b5736fff76",
+                ["x86_64-linux"] = "bc5794e66f51483b29f165ab5683b621cca6fd870aa1da4cfe1f8fe328ede29b",
             },
         },
     },
