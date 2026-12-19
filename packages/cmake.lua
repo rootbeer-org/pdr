@@ -69,28 +69,28 @@ return {
     },
     platforms = {
         ["aarch64-linux"] = {
-            default_version = "4.5.1",
+            default_version = "4.5.2",
         },
         ["aarch64-macos"] = {
-            default_version = "4.5.1",
+            default_version = "4.5.2",
         },
         ["x86_64-linux"] = {
-            default_version = "4.5.1",
+            default_version = "4.5.2",
         },
     },
     versions = {
-        ["4.5.0"] = {
-            digests = {
-                ["aarch64-linux"] = "424352d6133e8455e020da787008e8dc67abb18820af3532572ab35657e49213",
-                ["aarch64-macos"] = "424352d6133e8455e020da787008e8dc67abb18820af3532572ab35657e49213",
-                ["x86_64-linux"] = "424352d6133e8455e020da787008e8dc67abb18820af3532572ab35657e49213",
-            },
-        },
         ["4.5.1"] = {
             digests = {
                 ["aarch64-linux"] = "a79bf33cbe05686fdf79c2bbbcfe5e8e62ad16d3d540fa737cbedfeed41fb69e",
                 ["aarch64-macos"] = "a79bf33cbe05686fdf79c2bbbcfe5e8e62ad16d3d540fa737cbedfeed41fb69e",
                 ["x86_64-linux"] = "a79bf33cbe05686fdf79c2bbbcfe5e8e62ad16d3d540fa737cbedfeed41fb69e",
+            },
+        },
+        ["4.5.2"] = {
+            digests = {
+                ["aarch64-linux"] = "643d30d1e939eaf827a9a8c4f1ec3ff67c2f6df9f8b90dc523f2c37eb545a2a7",
+                ["aarch64-macos"] = "643d30d1e939eaf827a9a8c4f1ec3ff67c2f6df9f8b90dc523f2c37eb545a2a7",
+                ["x86_64-linux"] = "643d30d1e939eaf827a9a8c4f1ec3ff67c2f6df9f8b90dc523f2c37eb545a2a7",
             },
         },
     },
