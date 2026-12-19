@@ -39,13 +39,13 @@ return {
     },
     platforms = {
         ["aarch64-linux"] = {
-            default_version = "1.27.2",
+            default_version = "1.28.0",
         },
         ["aarch64-macos"] = {
-            default_version = "1.27.2",
+            default_version = "1.28.0",
         },
         ["x86_64-linux"] = {
-            default_version = "1.27.2",
+            default_version = "1.28.0",
         },
     },
     versions = {
@@ -57,6 +57,14 @@ return {
             },
             commit = "d116177dd925e085ba5dd340f8c644f4a1501a3b",
             revision = 2,
+        },
+        ["1.28.0"] = {
+            digests = {
+                ["aarch64-linux"] = "44cb6f1a7a4163b1f7782eeaa8ad98747c8d3067cd4ee97fb6128ee1c227dcda",
+                ["aarch64-macos"] = "44cb6f1a7a4163b1f7782eeaa8ad98747c8d3067cd4ee97fb6128ee1c227dcda",
+                ["x86_64-linux"] = "44cb6f1a7a4163b1f7782eeaa8ad98747c8d3067cd4ee97fb6128ee1c227dcda",
+            },
+            commit = "3dec3831421c56c7637ed2b7172de231a3e0215f",
         },
     },
 }
