@@ -27,7 +27,7 @@ return {
             },
         },
         ["aarch64-macos"] = {
-            default_version = "0.23.3.1",
+            default_version = "0.23.4.1",
             upstream = {
                 github = "imputnet/helium-macos",
                 repository_id = 933200785,
@@ -80,7 +80,11 @@ return {
         ["0.23.4.1"] = {
             digests = {
                 ["aarch64-linux"] = "20ee7e574f5e4f8ca475f22d32fb5cef9c3136c5132ba36f09543c004156d9b4",
+                ["aarch64-macos"] = "58cfa73de95d0a0ee843680797baa93819bd82e33dff40a266162f550ef85337",
                 ["x86_64-linux"] = "e99477eafdd4e6979c5cdc69651cca6a90468bd87b83c3e078a3ba295a03699b",
+            },
+            trees = {
+                ["aarch64-macos"] = "5b1517a5a318282a6288ed3f4315fba0d43a759d2d7aed2ce94e5252093d513f",
             },
         },
     },
