@@ -116,23 +116,23 @@ return {
     },
     platforms = {
         ["aarch64-linux"] = {
-            default_version = "1.22.4",
+            default_version = "1.22.5",
         },
         ["x86_64-linux"] = {
-            default_version = "1.22.4",
+            default_version = "1.22.5",
         },
     },
     versions = {
-        ["1.22.3"] = {
-            digests = {
-                ["aarch64-linux"] = "fe90af8441ad9fa9b064b8e53077cefb782a96f8a68276b031dc54af1789ff0b",
-                ["x86_64-linux"] = "fe90af8441ad9fa9b064b8e53077cefb782a96f8a68276b031dc54af1789ff0b",
-            },
-        },
         ["1.22.4"] = {
             digests = {
                 ["aarch64-linux"] = "f5e132ab96875c4baeadaa14073ee90c10af30da69c1be931a19410fd47cd06d",
                 ["x86_64-linux"] = "f5e132ab96875c4baeadaa14073ee90c10af30da69c1be931a19410fd47cd06d",
+            },
+        },
+        ["1.22.5"] = {
+            digests = {
+                ["aarch64-linux"] = "b46a99a5e56ea8f027e9315dd0a149f37b72257d56c61d415d6293d43674f43d",
+                ["x86_64-linux"] = "b46a99a5e56ea8f027e9315dd0a149f37b72257d56c61d415d6293d43674f43d",
             },
         },
     },
