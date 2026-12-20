@@ -36,13 +36,13 @@ return {
     },
     platforms = {
         ["aarch64-linux"] = {
-            default_version = "0.1.0-main+231c1e413249",
+            default_version = "0.1.0-main+7ba01809e97b",
         },
         ["aarch64-macos"] = {
-            default_version = "0.1.0-main+231c1e413249",
+            default_version = "0.1.0-main+7ba01809e97b",
         },
         ["x86_64-linux"] = {
-            default_version = "0.1.0-main+231c1e413249",
+            default_version = "0.1.0-main+7ba01809e97b",
         },
     },
     versions = {
@@ -64,14 +64,14 @@ return {
             commit = "44c68404098b3469e9551f730aeed23fcadafc71",
             serial = 20261122201048,
         },
-        ["0.1.0-main+9fe7b31da2bb"] = {
+        ["0.1.0-main+7ba01809e97b"] = {
             digests = {
-                ["aarch64-linux"] = "deb2278dee79aefa8772ba7614d37fa3828ac89b864be71ab5a6d72a97f7c73a",
-                ["aarch64-macos"] = "deb2278dee79aefa8772ba7614d37fa3828ac89b864be71ab5a6d72a97f7c73a",
-                ["x86_64-linux"] = "deb2278dee79aefa8772ba7614d37fa3828ac89b864be71ab5a6d72a97f7c73a",
+                ["aarch64-linux"] = "bbd6d9d13ebbe91c7a799fa4fd0aff19d52276b80b2247bec31726dff57fe436",
+                ["aarch64-macos"] = "bbd6d9d13ebbe91c7a799fa4fd0aff19d52276b80b2247bec31726dff57fe436",
+                ["x86_64-linux"] = "bbd6d9d13ebbe91c7a799fa4fd0aff19d52276b80b2247bec31726dff57fe436",
             },
-            commit = "9fe7b31da2bbf54aa27839294d685493dc97dd24",
-            serial = 20261122194520,
+            commit = "7ba01809e97b055f8f69b35097d804d020ca2041",
+            serial = 20261220224453,
         },
     },
 }
