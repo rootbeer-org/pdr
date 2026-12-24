@@ -23,25 +23,18 @@ return {
     platforms = {
         ["aarch64-linux"] = {
             target = "Linux-aarch64",
-            default_version = "2.3.1",
+            default_version = "2.3.2",
         },
         ["aarch64-macos"] = {
             target = "Darwin-arm64",
-            default_version = "2.3.1",
+            default_version = "2.3.2",
         },
         ["x86_64-linux"] = {
             target = "Linux-x86_64",
-            default_version = "2.3.1",
+            default_version = "2.3.2",
         },
     },
     versions = {
-        ["2.3.0"] = {
-            digests = {
-                ["aarch64-linux"] = "7e295d243d9b9439fa05628500daff4371a6861cc7e995ac4af4a0781f736cc6",
-                ["aarch64-macos"] = "b7af444bd8f91d3c307477e562f2cf3bd7595d62b9429185e4fa841563578cfc",
-                ["x86_64-linux"] = "cc8ba97f1c801b899f7c9eda9919dfc4ce4fa2c140c53e5add15aa2d0a1936f9",
-            },
-        },
         ["2.3.1"] = {
             digests = {
                 ["aarch64-linux"] = "95860913c46c8e6be92c56fa12e878fd81d37f072edae4456bde10433146e1fc",
@@ -52,6 +45,18 @@ return {
                 ["aarch64-linux"] = "c282b6c6902c61c1f01ab59b07ac6cb96e62be1d57815e8336be3fb2230a34a2",
                 ["aarch64-macos"] = "1a4a96c04f4a735d5dbfea819bb7292fb6f5d990fe0f8661a419f0db24eb72eb",
                 ["x86_64-linux"] = "17db0f4b9bf0f3f26732a44a7c99ddafc884e98936c3c03b7ea43c040c963314",
+            },
+        },
+        ["2.3.2"] = {
+            digests = {
+                ["aarch64-linux"] = "18cd5294b3433342c7063e953c3480f1cfbad1d623da190e4a6efacf8e8acac0",
+                ["aarch64-macos"] = "40fcf4757d218735382c25ac69b82eb6cff87e85f55eb476352372080d92cf51",
+                ["x86_64-linux"] = "3abeb717581deae347d8ef0ae3e27483ece12b21416000774f6865008dafe399",
+            },
+            trees = {
+                ["aarch64-linux"] = "371a77d7f2075c0b4e45c820950f431ed3bf81dc3b362cdf3d05f57720585be0",
+                ["aarch64-macos"] = "b86f586ea1f50058835942a89c61aa8e0f8576745cbe7b71d003bf2bf86292d8",
+                ["x86_64-linux"] = "0047317b6f9814cf807ca2ab98a9fc08092b5100dad713851e943e2840408cde",
             },
         },
     },
