@@ -70,23 +70,16 @@ return {
     },
     platforms = {
         ["aarch64-linux"] = {
-            default_version = "1.13.0",
+            default_version = "1.13.1",
         },
         ["aarch64-macos"] = {
-            default_version = "1.13.0",
+            default_version = "1.13.1",
         },
         ["x86_64-linux"] = {
-            default_version = "1.13.0",
+            default_version = "1.13.1",
         },
     },
     versions = {
-        ["1.12.1"] = {
-            digests = {
-                ["aarch64-linux"] = "ab0a6ca09f8ef70c564c8241fb5a23957886a0b53fb58412b5e07eaf07dba743",
-                ["aarch64-macos"] = "ab0a6ca09f8ef70c564c8241fb5a23957886a0b53fb58412b5e07eaf07dba743",
-                ["x86_64-linux"] = "ab0a6ca09f8ef70c564c8241fb5a23957886a0b53fb58412b5e07eaf07dba743",
-            },
-        },
         ["1.13.0"] = {
             digests = {
                 ["aarch64-linux"] = "9c689a80a73bd51d98868f463f3554a64e4def838a609c2bfd223f048b0c2d02",
@@ -97,6 +90,18 @@ return {
                 ["aarch64-linux"] = "76535b91ddf64dd75c628221e24288678f3666a5e73d049624b5671792b6427a",
                 ["aarch64-macos"] = "76535b91ddf64dd75c628221e24288678f3666a5e73d049624b5671792b6427a",
                 ["x86_64-linux"] = "76535b91ddf64dd75c628221e24288678f3666a5e73d049624b5671792b6427a",
+            },
+        },
+        ["1.13.1"] = {
+            digests = {
+                ["aarch64-linux"] = "5d9174368bcbd90902a8283311ac28f8d8a4aca7e0a01a8da4d547917add3cf2",
+                ["aarch64-macos"] = "5d9174368bcbd90902a8283311ac28f8d8a4aca7e0a01a8da4d547917add3cf2",
+                ["x86_64-linux"] = "5d9174368bcbd90902a8283311ac28f8d8a4aca7e0a01a8da4d547917add3cf2",
+            },
+            trees = {
+                ["aarch64-linux"] = "5d4fdd5503fd59f080e5a5b0957416818f101226409b800c8f6ee9c6f3899c81",
+                ["aarch64-macos"] = "5d4fdd5503fd59f080e5a5b0957416818f101226409b800c8f6ee9c6f3899c81",
+                ["x86_64-linux"] = "5d4fdd5503fd59f080e5a5b0957416818f101226409b800c8f6ee9c6f3899c81",
             },
         },
     },
