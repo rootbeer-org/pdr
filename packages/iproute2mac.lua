@@ -68,18 +68,18 @@ return {
     },
     platforms = {
         ["aarch64-macos"] = {
-            default_version = "1.7.7",
+            default_version = "1.8.0",
         },
     },
     versions = {
-        ["1.7.6"] = {
-            digests = {
-                ["aarch64-macos"] = "a5b8e4ec28e38232d5b9b149d824598fd561336e5456af39dfa21a75d707dfde",
-            },
-        },
         ["1.7.7"] = {
             digests = {
                 ["aarch64-macos"] = "dcbad9b9d6d26e9683c0bbad5a21477558e4df4df8810ddba79005fdca84a67e",
+            },
+        },
+        ["1.8.0"] = {
+            digests = {
+                ["aarch64-macos"] = "663e08f067582a56f36c2fbff9a66692b7f3e9578d6f41f11d0d40152aae7fd3",
             },
         },
     },
